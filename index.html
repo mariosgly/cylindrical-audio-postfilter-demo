@@ -22,21 +22,21 @@
 
   <main class="wrap">
     <section class="listening" aria-labelledby="listening-title">
+      <h2 id="listening-title">Audio examples</h2>
+      <p class="bitrate-note">
+        The NDAC-75 baseline and all postfilters reconstruct <strong>48 kHz mono audio</strong>
+        from a <strong>4.5 kbps</strong> bitstream.
+        NDAC emits 75 frames per second, one frame every 640 samples.
+        Each frame uses six codebooks with 1,024 entries each, so each index takes
+        log<sub>2</sub>(1,024) = 10 bits. The bitrate is 6 × 10 × 75 = 4,500 bits/s.
+      </p>
       <div class="listening-header">
-        <div>
-          <h2 id="listening-title">Audio examples</h2>
-          <p class="bitrate-note">
-            The NDAC-75 baseline and all postfilters reconstruct <strong>48 kHz mono audio</strong>
-            from a <strong>4.5 kbps</strong> bitstream.
-            NDAC emits 75 frames per second, one frame every 640 samples.
-            Each frame uses six codebooks with 1,024 entries each, so each index takes
-            log<sub>2</sub>(1,024) = 10 bits. The bitrate is 6 × 10 × 75 = 4,500 bits/s.
-          </p>
-          <p id="audio-status" role="status">Preparing the listening panel…</p>
-        </div>
+        <p id="audio-status" role="status">Preparing the listening panel…</p>
         <div class="track-control" hidden>
           <label for="track-choice">Test excerpt</label>
-          <select id="track-choice"></select>
+          <div class="track-select">
+            <select id="track-choice"></select>
+          </div>
         </div>
       </div>
       <div class="comparison">

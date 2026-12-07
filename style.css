@@ -65,7 +65,7 @@ h1 {
   justify-content: space-between;
   align-items: end;
   gap: 1rem;
-  margin-bottom: 1.45rem;
+  margin-block: 1rem 1.45rem;
 }
 
 h2 {
@@ -87,7 +87,7 @@ h2 {
 .track-control {
   display: grid;
   gap: .3rem;
-  min-width: 13.5rem;
+  width: min(100%, 18rem);
 }
 
 .track-control label {
@@ -96,26 +96,29 @@ h2 {
 }
 
 select {
+  display: block;
+  width: 100%;
   appearance: none;
-  padding: .6rem 2.35rem .6rem .85rem;
+  padding: .6rem 2.6rem .6rem .85rem;
   border: 1px solid #a0aab6;
   border-radius: .5rem;
   background: white;
   color: var(--ink);
   font: inherit;
+  text-overflow: ellipsis;
 }
 
-.track-control { position: relative; }
+.track-select { position: relative; }
 
-.track-control::after {
+.track-select::after {
   position: absolute;
+  top: 50%;
   right: 1rem;
-  bottom: 1.05rem;
   width: .5rem;
   height: .5rem;
   border: solid var(--ink);
   border-width: 0 2px 2px 0;
-  transform: rotate(45deg);
+  transform: translateY(-65%) rotate(45deg);
   content: "";
   pointer-events: none;
 }
