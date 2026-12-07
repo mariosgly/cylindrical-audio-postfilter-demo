@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Listen to matched Jamendo excerpts from NDAC-75, MP3, FlowDec, CyFM, and a distilled postfilter.">
+  <title>Jamendo listening examples · Cylindrical Audio Postfilter</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="masthead">
+        <span class="project-name">Cylindrical Flow Matching for Audio Postfiltering</span>
+        <a href="https://github.com/mariosgly/cylindrical-audio-postfilter">Project repository</a>
+      </div>
+      <div class="intro">
+        <div>
+          <h1>Jamendo<br>listening examples</h1>
+          <p>Compare the clean recording, two codec baselines, and the postfilters on the same ten-second excerpt.</p>
+        </div>
+        <div class="bitrate">
+          <span class="bitrate-value">4.5 <span>kbps</span></span>
+          <span class="bitrate-label">NDAC-75 input</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="listening" aria-labelledby="listening-title">
+      <div class="listening-header">
+        <div>
+          <h2 id="listening-title">A/B listening</h2>
+          <p id="audio-status" role="status">Preparing the listening panel…</p>
+        </div>
+        <div class="track-control" hidden>
+          <label for="track-choice">Test excerpt</label>
+          <select id="track-choice"></select>
+        </div>
+      </div>
+      <div class="comparison">
+        <section aria-labelledby="reference-title">
+          <h3 id="reference-title">Reference and codec baselines</h3>
+          <div id="references" class="audio-list"></div>
+        </section>
+        <section aria-labelledby="postfilter-title">
+          <h3 id="postfilter-title">Postfilters</h3>
+          <div id="postfilters" class="audio-list"></div>
+        </section>
+      </div>
+      <noscript><p>Enable JavaScript to load the audio list.</p></noscript>
+    </section>
+    <p class="listening-note">Jamendo test split · ten-second mono excerpts · six network evaluations for each flow postfilter</p>
+  </main>
+
+  <template id="audio-row">
+    <div class="audio-row">
+      <div class="method">
+        <h4></h4>
+        <p></p>
+      </div>
+      <div class="playback"></div>
+    </div>
+  </template>
+</body>
+</html>
