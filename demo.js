@@ -10,7 +10,7 @@ const postfilters = [
   ["flowdec-75m", "FlowDec-75m", "Released checkpoint"],
   ["cartesian", "Cartesian", "Large CyFM"],
   ["cylindrical", "Cylindrical", "Large CyFM, unit phase loss"],
-  ["disk-large", "Disk loss (large)", "Cylindrical CyFM"],
+  ["disk-large", "Large disk loss (teacher model)", "Cylindrical CyFM"],
   ["disk-small", "Disk loss (small)", "Cylindrical CyFM"],
   ["distilled", "Distilled disk loss", "Student reconstruction"],
 ];

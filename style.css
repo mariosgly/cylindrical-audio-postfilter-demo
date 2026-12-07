@@ -74,6 +74,11 @@ h2 {
   line-height: 1.18;
 }
 
+.bitrate-note {
+  max-width: 62ch;
+  margin-top: .45rem;
+}
+
 #audio-status {
   margin-top: .35rem;
   color: var(--muted);
