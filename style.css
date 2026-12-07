@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
   font-family: "Avenir Next", Avenir, system-ui, sans-serif;
-  color: #142a28;
-  background: #f3f6f3;
+  color: #191b1e;
+  background: #fff;
   line-height: 1.5;
-  --ink: #142a28;
-  --muted: #4d625d;
-  --line: #d6e0da;
-  --accent: #c2f3a9;
+  --ink: #191b1e;
+  --muted: #505966;
+  --line: #d7dfe5;
+  --accent: #244f99;
 }
 
 * { box-sizing: border-box; }
@@ -21,84 +21,44 @@ body { margin: 0; }
 }
 
 .hero {
-  background: #12332d;
-  color: #f8faf5;
+  text-align: center;
+  padding-block: clamp(2rem, 6vw, 3.75rem) 1.75rem;
 }
 
-.masthead {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  padding-block: 1.2rem;
-  border-bottom: 1px solid #527068;
+.course {
+  color: var(--muted);
+  font-size: .98rem;
 }
 
-.project-name {
-  font-weight: 700;
-  letter-spacing: .025em;
-}
-
-.masthead a {
-  color: #e0f0da;
+.project-link {
+  display: inline-block;
+  margin-top: .6rem;
+  color: var(--accent);
   font-size: .9rem;
   text-underline-offset: .24em;
-}
-
-.masthead a:hover { color: var(--accent); }
-
-.intro {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: end;
-  gap: 2.5rem;
-  padding-block: clamp(2rem, 6vw, 4rem);
 }
 
 h1, h2, h3, h4, p { margin: 0; }
 
 h1 {
-  font-size: clamp(2.85rem, 7.3vw, 5.6rem);
-  font-weight: 650;
-  letter-spacing: -.065em;
-  line-height: .99;
+  max-width: 31ch;
+  margin: 1.1rem auto .8rem;
+  font-size: clamp(2rem, 4.1vw, 3.4rem);
+  font-weight: 720;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+  text-wrap: balance;
 }
 
-.intro p {
-  max-width: 32rem;
-  margin-top: 1.2rem;
-  color: #dbebe3;
-  font-size: 1.05rem;
+.authors {
+  font-family: Georgia, serif;
+  font-size: 1.06rem;
 }
 
-.bitrate {
-  display: grid;
-  min-width: 11rem;
-  gap: .2rem;
-  padding: .65rem 0 .2rem 1.4rem;
-  border-left: 1px solid #64847a;
+.listening {
+  padding-block: 1.25rem 2.5rem;
+  border-top: 2px solid var(--ink);
 }
-
-.bitrate-value {
-  color: var(--accent);
-  font-size: clamp(2.1rem, 4vw, 3.6rem);
-  font-weight: 650;
-  letter-spacing: -.06em;
-  line-height: 1;
-}
-
-.bitrate-value span {
-  font-size: .95rem;
-  font-weight: 600;
-  letter-spacing: 0;
-}
-
-.bitrate-label {
-  color: #dbebe3;
-  font-size: .9rem;
-}
-
-.listening { padding-top: 2rem; }
 
 .listening-header {
   display: flex;
@@ -133,7 +93,7 @@ h2 {
 select {
   appearance: none;
   padding: .6rem 2.35rem .6rem .85rem;
-  border: 1px solid #9aafa5;
+  border: 1px solid #a0aab6;
   border-radius: .5rem;
   background: white;
   color: var(--ink);
@@ -156,11 +116,9 @@ select {
 }
 
 :focus-visible {
-  outline: 3px solid #347b5d;
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
-
-.masthead :focus-visible { outline-color: var(--accent); }
 
 .comparison {
   display: grid;
@@ -209,15 +167,9 @@ h4 { font-size: .97rem; font-weight: 680; }
 
 .placeholder {
   padding: .55rem .7rem;
-  border: 1px dashed #aebfb5;
+  border: 1px dashed #aab7c2;
   border-radius: .45rem;
-  background: #f4f7f4;
-  color: var(--muted);
-  font-size: .875rem;
-}
-
-.listening-note {
-  padding-block: 1.15rem 2.25rem;
+  background: #f0f4f7;
   color: var(--muted);
   font-size: .875rem;
 }
@@ -229,8 +181,6 @@ h4 { font-size: .97rem; font-weight: 680; }
 
 @media (max-width: 37rem) {
   .wrap { width: calc(100% - 2rem); }
-  .intro { grid-template-columns: 1fr; gap: 1.4rem; }
-  .bitrate { min-width: 0; padding-left: .8rem; }
   .listening-header { align-items: stretch; flex-direction: column; }
   .audio-row { grid-template-columns: 1fr; gap: .45rem; }
 }
